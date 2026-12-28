@@ -1,0 +1,1 @@
+[{:rule-id "rule-ai", :item {:feed-id "hn", :item-id "https://somebodygpt.com/", :title "SomebodyGPT – Humans Replace AI", :link "https://somebodygpt.com/", :published-at #inst "2026-12-28T12:39:41.000-00:00", :content "Comments"}, :excerpts [{:text "SomebodyGPT – Humans Replace AI", :matched-terms ["gpt"], :source :title}]}]
