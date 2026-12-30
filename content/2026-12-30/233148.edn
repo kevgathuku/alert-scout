@@ -1,0 +1,1 @@
+[{:rule-id "rule-ai", :item {:feed-id "hn", :item-id "https://www.jonathanlhuang.com/llms/", :title "How LLMs work, an intuitive and visual guide", :link "https://www.jonathanlhuang.com/llms/", :published-at #inst "2026-12-30T16:38:29.000-00:00", :content "Comments"}, :excerpts [{:text "How LLMs work, an intuitive and visual guide", :matched-terms ["llm"], :source :title}]}]
